@@ -1,0 +1,76 @@
+/**
+ * @file app_config.h
+ * @brief Transistor Titans ECNG3006. Central firmware design constants.
+ * @note Bench values are not clinical limits; calibrate the physical prototype.
+ */
+#ifndef APP_CONFIG_H
+#define APP_CONFIG_H
+
+#define APP_VERSION "1.0.0"
+#define CPU_HZ 48000000UL
+#define SAMPLE_HZ 200U
+#define SAMPLE_PERIOD_MS 5U
+#define ADC_MAX_COUNT 4095U
+#define ADC_REF_UV 3300000UL
+#define RTC_HZ 1024UL
+#define ADC_SAMPLE_LENGTH 15U
+#define SAMPLE_QUEUE_DEPTH 256U
+#define IBI_HISTORY_DEPTH 256U
+#define STORAGE_QUEUE_DEPTH 8U
+#define COMMAND_QUEUE_DEPTH 4U
+#define OUTPUT_QUEUE_DEPTH 5U
+#define UART_RX_CAPACITY 256U
+#define UART_TX_CAPACITY 512U
+#define UART_BAUD 115200UL
+#define COMMAND_MAX 96U
+#define LINE_MAX 256U
+#define SETTLE_MS 3000U
+#define REPORT_MS 1000U
+#define PNN_WINDOW_MS 60000U
+#define PNN_MIN_INTERVALS 20U
+#define PNN_MIN_VALID_PCT 80U
+#define PNN_DIFF_MS 50U
+#define MA_LENGTH 5U
+#define BASELINE_SAMPLES 200U
+#define ENVELOPE_HALF_MS 2000U
+#define REFRACTORY_MS 250U
+#define MIN_IBI_MS 270U
+#define MAX_IBI_MS 2005U
+#define STALE_MS 3000U
+#define MEDIAN_LENGTH 7U
+#define ARTIFACT_PCT 30U
+#define REACQUIRE_REJECTS 3U
+#define BPM_AVG_COUNT 5U
+#define BPM_MIN_COUNT 3U
+#define BUTTON_PERIOD_MS 20U
+#define DEBOUNCE_MS 40U
+#define ALARM_PERIOD_MS 50U
+#define ALARM_PERSIST 3U
+#define HR_HYST_X10 20U
+#define PNN_HYST_X10 20U
+#define SILENCE_MS 60000UL
+#define LOGIN_TIMEOUT_MS 300000UL
+#define LOGIN_LOCK_MS 30000UL
+#define LOGIN_MAX_FAILURES 3U
+#define PASSWORD_MAX 39U
+#define DEFAULT_INTERVAL_S 1U
+#define DEFAULT_COUNT 0U
+#define DEFAULT_HR_LOW_X10 400U
+#define DEFAULT_HR_HIGH_X10 1800U
+#define DEFAULT_PNN_LOW_X10 100U
+#define DEFAULT_PNN_HIGH_X10 800U
+#define DEFAULT_HR_ERR_X10 30U
+#define DEFAULT_PNN_ERR_X10 50U
+#define DEFAULT_DC_MIN 120U
+#define DEFAULT_DC_MAX 3850U
+#define DEFAULT_AC_MIN 100U
+#define DEFAULT_AC_MAX 2950U
+#define DEFAULT_MIN_AMP 8U
+#define DEFAULT_POLARITY 1U /* 1 = negative-going pulse; scope to verify */
+#define DEFAULT_BUZZER_HZ 4000U
+#define DIAGNOSTIC_MODE_DEFAULT 0
+#ifndef DIAGNOSTIC_MODE
+#define DIAGNOSTIC_MODE DIAGNOSTIC_MODE_DEFAULT
+#endif
+
+#endif

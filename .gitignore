@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+include/private_credentials.h
+__pycache__/
+*.exe
+*.o

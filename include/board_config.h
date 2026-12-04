@@ -1,0 +1,40 @@
+#ifndef BOARD_CONFIG_H
+#define BOARD_CONFIG_H
+/* MKR Zero Rev C. Ports: 0 = PORTA, 1 = PORTB. */
+#define PIN_LED_YELLOW_PORT 0U
+#define PIN_LED_YELLOW_BIT 22U
+#define PIN_BUZZER_PORT 0U
+#define PIN_BUZZER_BIT 23U
+#define PIN_IR_PORT 0U
+#define PIN_IR_BIT 10U
+#define PIN_LED_RED_PORT 0U
+#define PIN_LED_RED_BIT 11U
+#define PIN_SENSOR_PORT 1U
+#define PIN_SENSOR_BIT 10U
+#define PIN_LED_GREEN_PORT 1U
+#define PIN_LED_GREEN_BIT 11U
+#define PIN_START_PORT 0U
+#define PIN_START_BIT 20U
+#define PIN_SILENCE_PORT 0U
+#define PIN_SILENCE_BIT 21U
+#define PIN_DIP0_BIT 16U
+#define PIN_DIP1_BIT 17U
+#define PIN_DIP2_BIT 19U
+#define PIN_DIP3_BIT 8U
+#define PIN_PULSE_PORT 1U
+#define PIN_PULSE_BIT 2U
+#define PIN_PULSE_AIN 10U
+#define PIN_DC_PORT 0U
+#define PIN_DC_BIT 4U
+#define PIN_DC_AIN 4U
+#define PIN_DAC_PORT 0U
+#define PIN_DAC_BIT 2U
+#define PIN_TOGGLE_PORT 0U
+#define PIN_TOGGLE_BIT 6U
+#define PIN_BUSY_PORT 0U
+#define PIN_BUSY_BIT 7U
+#define PIN_UART_TX_PORT 1U
+#define PIN_UART_TX_BIT 22U
+#define PIN_UART_RX_PORT 1U
+#define PIN_UART_RX_BIT 23U
+#endif

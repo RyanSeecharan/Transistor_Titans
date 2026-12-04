@@ -1,0 +1,105 @@
+Processing app (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  88.5% (used 29004 bytes from 32768 bytes)
+Flash: [==        ]  18.5% (used 48368 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.76 seconds =========================
+Processing test_gpio (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  87.4% (used 28636 bytes from 32768 bytes)
+Flash: [=         ]   9.7% (used 25316 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.55 seconds =========================
+Processing test_adc (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  87.4% (used 28636 bytes from 32768 bytes)
+Flash: [=         ]  10.1% (used 26384 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.50 seconds =========================
+Processing test_sampling (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  87.4% (used 28636 bytes from 32768 bytes)
+Flash: [=         ]  10.1% (used 26404 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.51 seconds =========================
+Processing test_uart (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  87.4% (used 28636 bytes from 32768 bytes)
+Flash: [=         ]   9.6% (used 25096 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.49 seconds =========================
+Processing test_sd (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========  ]  78.4% (used 25676 bytes from 32768 bytes)
+Flash: [=         ]  11.9% (used 31204 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.68 seconds =========================
+Processing test_signal (platform: atmelsam @ 9.0.0; board: mkrzero; framework: arduino)
+PLATFORM: Atmel SAM (9.0.0) > Arduino MKRZERO
+HARDWARE: SAMD21G18A 48MHz, 32KB RAM, 256KB Flash
+PACKAGES: 
+ - framework-arduino-samd @ 1.8.14 
+ - framework-cmsis @ 1.40500.0 (4.5.0) 
+ - framework-cmsis-atmel @ 1.2.2 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+|-- FreeRTOS_SAMD21 @ 2.3.0
+|-- SD @ 1.3.0
+|-- SPI @ 1.0
+RAM:   [========= ]  88.5% (used 29004 bytes from 32768 bytes)
+Flash: [=         ]  11.6% (used 30508 bytes from 262144 bytes)
+========================= [SUCCESS] Took 2.64 seconds =========================
+app            SUCCESS   00:00:02.758
+test_gpio      SUCCESS   00:00:02.551
+test_adc       SUCCESS   00:00:02.501
+test_sampling  SUCCESS   00:00:02.506
+test_uart      SUCCESS   00:00:02.493
+test_sd        SUCCESS   00:00:02.683
+test_signal    SUCCESS   00:00:02.641
