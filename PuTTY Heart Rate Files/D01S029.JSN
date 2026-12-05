@@ -1,0 +1,16 @@
+{"device":1,"session":29,"sequence":1,"utc":"2026-12-03T03:23:48Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"D164"}
+{"device":1,"session":29,"sequence":2,"utc":"2026-12-03T03:23:49Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"FFFC"}
+{"device":1,"session":29,"sequence":3,"utc":"2026-12-03T03:23:50Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"5DEA"}
+{"device":1,"session":29,"sequence":4,"utc":"2026-12-03T03:23:51Z","elapsed_ms":4000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"4ACF"}
+{"device":1,"session":29,"sequence":5,"utc":"2026-12-03T03:23:52Z","elapsed_ms":5000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"8D64"}
+{"device":1,"session":29,"sequence":6,"utc":"2026-12-03T03:23:53Z","elapsed_ms":6000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"A3FC"}
+{"device":1,"session":29,"sequence":7,"utc":"2026-12-03T03:23:54Z","elapsed_ms":7000,"bpm":59.0,"pnn50":null,"flags":64,"alarm":16,"crc":"FFC4"}
+{"device":1,"session":29,"sequence":8,"utc":"2026-12-03T03:23:55Z","elapsed_ms":8000,"bpm":59.3,"pnn50":null,"flags":64,"alarm":16,"crc":"1721"}
+{"device":1,"session":29,"sequence":9,"utc":"2026-12-03T03:23:56Z","elapsed_ms":9000,"bpm":59.4,"pnn50":null,"flags":64,"alarm":16,"crc":"2D31"}
+{"device":1,"session":29,"sequence":10,"utc":"2026-12-03T03:23:57Z","elapsed_ms":10000,"bpm":60.5,"pnn50":null,"flags":64,"alarm":16,"crc":"663B"}
+{"device":1,"session":29,"sequence":11,"utc":"2026-12-03T03:23:58Z","elapsed_ms":11000,"bpm":60.1,"pnn50":null,"flags":64,"alarm":16,"crc":"B266"}
+{"device":1,"session":29,"sequence":12,"utc":"2026-12-03T03:23:59Z","elapsed_ms":12000,"bpm":60.0,"pnn50":null,"flags":64,"alarm":16,"crc":"EBDD"}
+{"device":1,"session":29,"sequence":13,"utc":"2026-12-03T03:24:00Z","elapsed_ms":13000,"bpm":59.9,"pnn50":null,"flags":64,"alarm":16,"crc":"3519"}
+{"device":1,"session":29,"sequence":14,"utc":"2026-12-03T03:24:01Z","elapsed_ms":14000,"bpm":60.0,"pnn50":null,"flags":64,"alarm":16,"crc":"2A19"}
+{"device":1,"session":29,"sequence":15,"utc":"2026-12-03T03:24:02Z","elapsed_ms":15000,"bpm":59.5,"pnn50":null,"flags":64,"alarm":16,"crc":"BF9B"}
+{"device":1,"session":29,"sequence":16,"utc":"2026-12-03T03:24:03Z","elapsed_ms":16000,"bpm":59.9,"pnn50":null,"flags":64,"alarm":16,"crc":"6E1B"}

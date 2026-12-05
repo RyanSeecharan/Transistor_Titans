@@ -1,0 +1,2 @@
+device,session,sequence,utc,elapsed_ms,bpm,pnn50,flags,alarm,crc
+4,4,1,2026-12-03T03:42:45Z,1000,NA,NA,97,0,FB28

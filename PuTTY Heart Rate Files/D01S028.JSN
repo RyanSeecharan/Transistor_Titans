@@ -1,0 +1,6 @@
+{"device":1,"session":28,"sequence":1,"utc":"2026-12-03T03:23:39Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"F5EE"}
+{"device":1,"session":28,"sequence":2,"utc":"2026-12-03T03:23:40Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"1006"}
+{"device":1,"session":28,"sequence":3,"utc":"2026-12-03T03:23:41Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"9D60"}
+{"device":1,"session":28,"sequence":4,"utc":"2026-12-03T03:23:42Z","elapsed_ms":4000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"7A06"}
+{"device":1,"session":28,"sequence":5,"utc":"2026-12-03T03:23:43Z","elapsed_ms":5000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"4DEE"}
+{"device":1,"session":28,"sequence":6,"utc":"2026-12-03T03:23:44Z","elapsed_ms":6000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"6392"}

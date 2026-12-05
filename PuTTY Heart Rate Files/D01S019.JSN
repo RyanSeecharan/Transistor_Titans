@@ -1,0 +1,14 @@
+{"device":1,"session":19,"sequence":1,"utc":"2026-12-03T03:21:56Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"9C3C"}
+{"device":1,"session":19,"sequence":2,"utc":"2026-12-03T03:21:57Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"B2A4"}
+{"device":1,"session":19,"sequence":3,"utc":"2026-12-03T03:21:58Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":100,"alarm":0,"crc":"1279"}
+{"device":1,"session":19,"sequence":4,"utc":"2026-12-03T03:21:59Z","elapsed_ms":4000,"bpm":null,"pnn50":null,"flags":100,"alarm":0,"crc":"55AF"}
+{"device":1,"session":19,"sequence":5,"utc":"2026-12-03T03:22:00Z","elapsed_ms":5000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"6A6E"}
+{"device":1,"session":19,"sequence":6,"utc":"2026-12-03T03:22:01Z","elapsed_ms":6000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"C948"}
+{"device":1,"session":19,"sequence":7,"utc":"2026-12-03T03:22:02Z","elapsed_ms":7000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"835D"}
+{"device":1,"session":19,"sequence":8,"utc":"2026-12-03T03:22:03Z","elapsed_ms":8000,"bpm":59.9,"pnn50":null,"flags":64,"alarm":16,"crc":"6A38"}
+{"device":1,"session":19,"sequence":9,"utc":"2026-12-03T03:22:04Z","elapsed_ms":9000,"bpm":59.4,"pnn50":null,"flags":64,"alarm":16,"crc":"A352"}
+{"device":1,"session":19,"sequence":10,"utc":"2026-12-03T03:22:05Z","elapsed_ms":10000,"bpm":59.7,"pnn50":null,"flags":64,"alarm":16,"crc":"F9E1"}
+{"device":1,"session":19,"sequence":11,"utc":"2026-12-03T03:22:06Z","elapsed_ms":11000,"bpm":59.6,"pnn50":null,"flags":64,"alarm":16,"crc":"162E"}
+{"device":1,"session":19,"sequence":12,"utc":"2026-12-03T03:22:07Z","elapsed_ms":12000,"bpm":60.0,"pnn50":null,"flags":64,"alarm":16,"crc":"8417"}
+{"device":1,"session":19,"sequence":13,"utc":"2026-12-03T03:22:08Z","elapsed_ms":13000,"bpm":59.6,"pnn50":null,"flags":64,"alarm":16,"crc":"59B8"}
+{"device":1,"session":19,"sequence":14,"utc":"2026-12-03T03:22:09Z","elapsed_ms":14000,"bpm":60.0,"pnn50":null,"flags":64,"alarm":16,"crc":"1009"}

@@ -1,0 +1,3 @@
+{"device":1,"session":27,"sequence":1,"utc":"2026-12-03T03:23:35Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"58DF"}
+{"device":1,"session":27,"sequence":2,"utc":"2026-12-03T03:23:36Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"8604"}
+{"device":1,"session":27,"sequence":3,"utc":"2026-12-03T03:23:37Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"0B62"}

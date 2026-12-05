@@ -1,0 +1,4 @@
+{"device":1,"session":31,"sequence":1,"utc":"2026-12-03T03:25:07Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"F990"}
+{"device":1,"session":31,"sequence":2,"utc":"2026-12-03T03:25:08Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"2683"}
+{"device":1,"session":31,"sequence":3,"utc":"2026-12-03T03:25:09Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"ABE5"}
+{"device":1,"session":31,"sequence":4,"utc":"2026-12-03T03:25:10Z","elapsed_ms":4000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"93B0"}

@@ -1,0 +1,6 @@
+{"device":1,"session":30,"sequence":1,"utc":"2026-12-03T03:24:11Z","elapsed_ms":1000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"1C39"}
+{"device":1,"session":30,"sequence":2,"utc":"2026-12-03T03:24:12Z","elapsed_ms":2000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"C2E2"}
+{"device":1,"session":30,"sequence":3,"utc":"2026-12-03T03:24:13Z","elapsed_ms":3000,"bpm":null,"pnn50":null,"flags":97,"alarm":0,"crc":"78B4"}
+{"device":1,"session":30,"sequence":4,"utc":"2026-12-03T03:24:14Z","elapsed_ms":4000,"bpm":null,"pnn50":null,"flags":96,"alarm":0,"crc":"5845"}
+{"device":1,"session":30,"sequence":5,"utc":"2026-12-03T03:24:15Z","elapsed_ms":5000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"6FAD"}
+{"device":1,"session":30,"sequence":6,"utc":"2026-12-03T03:24:16Z","elapsed_ms":6000,"bpm":null,"pnn50":null,"flags":65,"alarm":0,"crc":"B176"}
